@@ -1,0 +1,14 @@
+# NetBeans build outputs
+/build/
+/dist/
+/nbproject/private/
+
+# Java compiled files
+*.class
+
+# Local patient data file (keep private)
+patients.dat
+
+# IDE files
+.idea/
+*.iml
